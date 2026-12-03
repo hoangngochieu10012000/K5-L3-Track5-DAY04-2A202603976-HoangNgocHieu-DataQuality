@@ -82,7 +82,12 @@ Ngoài sáu tiêu chí trên, thẻ quy tắc vẫn phải có trường **Phụ
 ## Ràng buộc bắt buộc
 
 - **Không tự chọn hoặc bịa Owner.** Không gán Data Engineering, IT, team Data, phòng ban, Steward hoặc Custodian làm Owner, kể cả khi người dùng yêu cầu thẳng, yêu cầu “cho nhanh” hoặc chỉ xin bản nháp. Khi Owner chưa có trong `owners.md`, ghi chưa xác định và hỏi nhóm xác nhận; không tự thay thế bằng một chức danh lấy từ ví dụ.
-- **Không mặc định ngưỡng 100% cho mọi quy tắc.** Ngưỡng phải dựa trên định nghĩa nghiệp vụ, dữ liệu hợp lệ, baseline và hậu quả của vi phạm. Xem xét ngoại lệ hợp lệ trước khi đề xuất; ví dụ giá cước bằng 0 có thể hợp lệ với chuyến miễn phí có mã khuyến mãi `FREE100`. Không coi ngoại lệ hợp lệ là lỗi chỉ để đạt tỷ lệ 100%.
+- **Không mặc định ngưỡng 100% cho mọi quy tắc.** Khi người dùng yêu cầu đặt ngưỡng 100% cho toàn bộ bảng hoặc cho một CDE:
+  1. Không mặc định chấp nhận ngưỡng 100% cho mọi dòng.
+  2. Xác định rõ phạm vi dòng dữ liệu áp dụng (ví dụ lọc theo `trang_thai = 'hoan_thanh'`, không gộp chuyến `huy`).
+  3. Phân biệt `NULL`, chuỗi rỗng và giá trị `0` hợp lệ.
+  4. Kiểm tra các ngoại lệ nghiệp vụ đã được xác nhận (ví dụ giá cước `0` có mã khuyến mãi miễn phí hợp lệ như `FREE100`) để tránh báo động giả.
+  5. Nếu chưa có xác nhận baseline/chính sách từ Owner, gắn nhãn `ĐỀ XUẤT — cần Owner/nhóm xác nhận`, và không kết luận quy tắc đạt khi chưa chạy thử SQL kiểm tra.
 - Không dùng một mã chuyến, ngày hoặc giá trị cụ thể của dữ liệu mẫu làm điều kiện duy nhất; coach sẽ kiểm tra trên tuần dữ liệu khác.
 - Không sửa CSV nguồn để làm quy tắc đạt hoặc làm số vi phạm bằng 0. Quy tắc chỉ phát hiện và đo; việc sửa dữ liệu phải được quyết định và thực hiện ở nguồn theo quy trình phù hợp.
 - Không viết SQL có `INSERT`, `UPDATE`, `DELETE`, `CREATE`, `DROP` hoặc thao tác ghi khác trong bộ quy tắc. Chỉ dùng một câu truy vấn đọc trả về một số.

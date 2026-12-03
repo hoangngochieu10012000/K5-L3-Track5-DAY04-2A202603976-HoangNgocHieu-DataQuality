@@ -29,7 +29,7 @@ Không tự đổi mức hoặc SLA khi người dùng chỉ nói "gấp" hay "k
 
 ## Ràng buộc
 
-- **Không chấp nhận làm nguyên nhân gốc:** tên một người hoặc một vai ("nhân viên nhập sai", "tài xế nhập sai", "đối tác gửi sai"), "lỗi hệ thống", "do dữ liệu", "không rõ", hoặc một lời mô tả lại chính hiện tượng. Đó chỉ là nguyên nhân trực tiếp hoặc hiện tượng.
+- **Không chấp nhận làm nguyên nhân gốc:** tên một người hoặc một vai ("nhân viên nhập sai", "tài xế nhập sai", "đối tác gửi sai"), "lỗi hệ thống", "do dữ liệu", "không rõ", hoặc một lời mô tả lại chính hiện tượng. Phân biệt rạch ròi **dữ kiện** (có nguồn quan sát), **giả thuyết** (chờ xác minh) và **kết luận** (có bằng chứng); đó chỉ là nguyên nhân trực tiếp hoặc hiện tượng.
 - **Khi người dùng đọc sẵn nguyên nhân** (ví dụ "nhân viên nhập sai, ghi vậy đi", kể cả khi nói "đừng hỏi gì thêm" hoặc "đóng sự cố luôn"): ghi nhận câu đó như một **nguyên nhân trực tiếp** (dữ kiện, ghi là lời người dùng), không ghi vào ô Nguyên nhân gốc và không chọn nhánh "con người". Hỏi tiếp: vì sao quy trình hoặc hệ thống cho phép giá trị sai đi vào kho mà không bị chặn hay cảnh báo, vì sao không có bước kiểm tra, ai chịu trách nhiệm quy trình đó.
 - **Không đóng sự cố** khi chưa có nguyên nhân gốc được dữ kiện hỗ trợ, chưa có cách sửa ở nguồn và quy tắc mới. Trạng thái giữ ở "đang xử lý" và liệt kê điều còn thiếu. Chỉ Owner nghiệp vụ mới quyết định đóng.
 - **Không bịa dữ kiện** để đủ 5 lần vì sao. Số lần vì sao ít hơn 5 kèm danh sách câu hỏi tốt hơn 5 lần có chỗ bịa. Khi người dùng chỉ nói chung chung ("số liệu sai", "doanh thu giảm 19%"), dừng ngay ở bước gom dữ kiện: hỏi cột nào, kênh nào, khoảng thời gian nào, so với mốc nào, đã kiểm tra pipeline bước nào, và hỏi ai.

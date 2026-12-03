@@ -1,1 +1,15 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng/ngày,chan,1,Trưởng khối Vận hành (`emvuthosan`),4,Giám đốc Kinh doanh và Kế toán
+DQ-R02,chuyen_di.gia_cuoc_vnd,Chính xác,0 dòng/ngày,cach_ly,2,Trưởng khối Vận hành (`emvuthosan`),24,Nhóm tích hợp đối tác và Data Science
+DQ-R03,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng/ngày,cach_ly,1,Trưởng khối Vận hành (`emvuthosan`),4,Kế toán và Data Science
+DQ-R04,chuyen_di.trang_thai,Hợp lệ,0 dòng/ngày,canh_bao,2,Trưởng khối Vận hành (`emvuthosan`),24,Data Science và đội phát triển ứng dụng
+DQ-R05,chuyen_di.trang_thai,Nhất quán,0 dòng/ngày,canh_bao,2,Trưởng khối Vận hành (`emvuthosan`),24,Đội phát triển ứng dụng và Data Science
+DQ-R06,chuyen_di.tai_xe_id,Đầy đủ,0 dòng/ngày,cach_ly,2,Trưởng khối Vận hành (`emvuthosan`),24,Nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.tai_xe_id,Hợp lệ,0 dòng/ngày,canh_bao,2,Trưởng khối Vận hành (`emvuthosan`),24,Bộ phận Quản lý tài xế và Data Science
+DQ-R08,chuyen_di.chuyen_id,Duy nhất,0 dòng thừa/ngày,chan,1,Trưởng khối Vận hành (`emvuthosan`),4,Custodian Data Engineering và Giám đốc Kinh doanh
+DQ-R09,chuyen_di.kenh,Hợp lệ,0 dòng/ngày,canh_bao,2,Trưởng Marketing (`buiquyanh9-ai`),24,Giám đốc Kinh doanh và Marketing
+DQ-R10,chuyen_di.ghi_nhan_luc,Kịp thời,<= 2 giờ (0 dòng trễ/ngày),canh_bao,2,Trưởng khối Vận hành (`emvuthosan`),24,Custodian Data Engineering và Marketing
+DQ-R11,chuyen_di.ket_thuc_luc,Kịp thời,0 dòng tương lai/ngày,canh_bao,3,Trưởng khối Vận hành (`emvuthosan`),72,Đội phát triển ứng dụng và Data Science
+DQ-R12,thanh_toan.don_vi,Hợp lệ,0 dòng/ngày,chan,1,Trưởng khối Vận hành (`emvuthosan`),4,Giám đốc Kinh doanh và Kế toán
+DQ-R13,thanh_toan.so_tien,Nhất quán,0 dòng lệch/ngày,chan,1,Trưởng khối Vận hành (`emvuthosan`),4,Kế toán và Giám đốc Kinh doanh
+DQ-R14,chuyen_di.doi_tac_id,Đầy đủ,0 dòng/ngày,canh_bao,3,Trưởng Marketing (`buiquyanh9-ai`),72,Nhóm hợp tác đối tác
